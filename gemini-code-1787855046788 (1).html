@@ -1,0 +1,972 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Тетрадь · Алфавит</title>
+  <link rel="icon" type="image/png" href="data:image/png;base64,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" />
+  <script src="https://unpkg.com/react@18/umd/react.production.min.js" crossorigin></script>
+  <script src="https://unpkg.com/react-dom@18/umd/react-dom.production.min.js" crossorigin></script>
+  <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+</head>
+<body style="margin: 0; background: #17110b;">
+  <div id="root"></div>
+
+  <script type="text/babel">
+    const { useState, useEffect, useRef, useCallback } = React;
+
+    // Эмуляция window.storage для работы прямо в браузере (через localStorage)
+    if (!window.storage) {
+      window.storage = {
+        get: async (key) => {
+          const val = localStorage.getItem(key);
+          return val ? { value: val } : null;
+        },
+        set: async (key, val) => {
+          localStorage.setItem(key, val);
+          return true;
+        }
+      };
+    }
+
+    const ALPHABET = [
+      "а", "б", "в", "г", "д", "е", "ё", "ж", "з", "и", "й", "к", "л", "м", "н",
+      "о", "п", "р", "с", "т", "у", "ф", "х", "ц", "ч", "ш", "щ", "ъ", "ы", "ь",
+      "э", "ю", "я",
+    ];
+
+    const STORAGE_KEY = "alphabet-notebook-state-v2";
+
+    function genId(prefix) {
+      return `${prefix}-${Date.now().toString(36)}-${Math.random().toString(36).slice(2, 7)}`;
+    }
+
+    function createDefaultPages() {
+      return ALPHABET.map((letter, i) => ({
+        id: `${letter}-1-${i}`,
+        letter,
+        variant: 1,
+        notes: [],
+      }));
+    }
+
+    function normalizePages(rawPages) {
+      if (!Array.isArray(rawPages) || !rawPages.length) return createDefaultPages();
+      return rawPages.map((p, i) => {
+        if (Array.isArray(p.notes)) return p;
+        const notes =
+          typeof p.content === "string" && p.content.trim()
+            ? [{ id: genId("note"), x: 10, y: 14, text: p.content }]
+            : [];
+        return { id: p.id || `${p.letter}-${i}`, letter: p.letter, variant: p.variant || 1, notes };
+      });
+    }
+
+    const clamp = (v, min, max) => Math.min(max, Math.max(min, v));
+
+    function AlphabetNotebook() {
+      const [isAuthenticated, setIsAuthenticated] = useState(false);
+      const [passwordInput, setPasswordInput] = useState("");
+      const [authError, setAuthError] = useState(false);
+
+      const [pages, setPages] = useState(null);
+      const [currentIndex, setCurrentIndex] = useState(0);
+      const [saveState, setSaveState] = useState("idle");
+      const [pageWidth, setPageWidth] = useState(0);
+      const [showHint, setShowHint] = useState(true);
+      const [focusNoteId, setFocusNoteId] = useState(null);
+
+      const scrollerRef = useRef(null);
+      const saveTimerRef = useRef(null);
+      const rafRef = useRef(null);
+      const isProgrammaticScroll = useRef(false);
+      const programmaticTimerRef = useRef(null);
+      const didInitialScrollRef = useRef(false);
+      const hintTimerRef = useRef(null);
+      const noteNodeRefs = useRef(new Map());
+      const dragDistanceRef = useRef(0);
+
+      const handleLogin = (e) => {
+        e.preventDefault();
+        if (passwordInput === "1303") {
+          setIsAuthenticated(true);
+          setAuthError(false);
+        } else {
+          setAuthError(true);
+          setPasswordInput("");
+        }
+      };
+
+      useEffect(() => {
+        if (!isAuthenticated) return;
+        let cancelled = false;
+        (async () => {
+          try {
+            const res = await window.storage.get(STORAGE_KEY, false);
+            if (cancelled) return;
+            if (res && res.value) {
+              const parsed = JSON.parse(res.value);
+              const loadedPages = normalizePages(parsed.pages);
+              setPages(loadedPages);
+              setCurrentIndex(
+                Math.max(0, Math.min(loadedPages.length - 1, parsed.currentIndex || 0))
+              );
+            } else {
+              setPages(createDefaultPages());
+            }
+          } catch (e) {
+            if (!cancelled) setPages(createDefaultPages());
+          }
+        })();
+        return () => {
+          cancelled = true;
+        };
+      }, [isAuthenticated]);
+
+      useEffect(() => {
+        if (!isAuthenticated) return;
+        function measure() {
+          if (scrollerRef.current) setPageWidth(scrollerRef.current.clientWidth);
+        }
+        measure();
+        window.addEventListener("resize", measure);
+        return () => window.removeEventListener("resize", measure);
+      }, [isAuthenticated, pages]);
+
+      useEffect(() => {
+        if (!isAuthenticated || !pages) return;
+        setSaveState("saving");
+        if (saveTimerRef.current) clearTimeout(saveTimerRef.current);
+        saveTimerRef.current = setTimeout(async () => {
+          try {
+            await window.storage.set(
+              STORAGE_KEY,
+              JSON.stringify({ pages, currentIndex }),
+              false
+            );
+            setSaveState("saved");
+            setTimeout(() => setSaveState("idle"), 1400);
+          } catch (e) {
+            setSaveState("idle");
+          }
+        }, 650);
+        return () => clearTimeout(saveTimerRef.current);
+      }, [isAuthenticated, pages, currentIndex]);
+
+      const scrollToIndex = useCallback(
+        (index, smooth = true) => {
+          if (!scrollerRef.current || !pageWidth) return;
+          isProgrammaticScroll.current = true;
+          scrollerRef.current.scrollTo({
+            left: index * pageWidth,
+            behavior: smooth ? "smooth" : "auto",
+          });
+          setCurrentIndex(index);
+          clearTimeout(programmaticTimerRef.current);
+          programmaticTimerRef.current = setTimeout(
+            () => {
+              isProgrammaticScroll.current = false;
+            },
+            smooth ? 500 : 60
+          );
+        },
+        [pageWidth]
+      );
+
+      useEffect(() => {
+        if (pages && pageWidth && !didInitialScrollRef.current) {
+          didInitialScrollRef.current = true;
+          scrollToIndex(currentIndex, false);
+        }
+      }, [pages, pageWidth]);
+
+      const handleAddVariant = useCallback(
+        (pageId) => {
+          const index = pages.findIndex((p) => p.id === pageId);
+          if (index === -1) return;
+          const letter = pages[index].letter;
+          const maxVariant = Math.max(
+            ...pages.filter((p) => p.letter === letter).map((p) => p.variant)
+          );
+          const newPage = { id: genId(letter), letter, variant: maxVariant + 1, notes: [] };
+          const next = [...pages.slice(0, index + 1), newPage, ...pages.slice(index + 1)];
+          setPages(next);
+          requestAnimationFrame(() => {
+            requestAnimationFrame(() => scrollToIndex(index + 1, true));
+          });
+        },
+        [pages, scrollToIndex]
+      );
+
+      const addNoteAt = useCallback((pageId, xPct, yPct) => {
+        const id = genId("note");
+        setPages((prev) =>
+          prev.map((p) =>
+            p.id === pageId
+              ? { ...p, notes: [...p.notes, { id, x: xPct, y: yPct, text: "" }] }
+              : p
+          )
+        );
+        setFocusNoteId(id);
+      }, []);
+
+      const updateNoteText = useCallback((pageId, noteId, text) => {
+        setPages((prev) =>
+          prev.map((p) =>
+            p.id !== pageId
+              ? p
+              : { ...p, notes: p.notes.map((n) => (n.id === noteId ? { ...n, text } : n)) }
+          )
+        );
+      }, []);
+
+      const deleteNote = useCallback((pageId, noteId) => {
+        setPages((prev) =>
+          prev.map((p) =>
+            p.id !== pageId ? p : { ...p, notes: p.notes.filter((n) => n.id !== noteId) }
+          )
+        );
+      }, []);
+
+      const handleNoteBlur = useCallback(
+        (pageId, noteId, text) => {
+          if (!text.trim()) deleteNote(pageId, noteId);
+        },
+        [deleteNote]
+      );
+
+      const handleCanvasClick = useCallback(
+        (e, pageId) => {
+          if (dragDistanceRef.current > 6) {
+            dragDistanceRef.current = 0;
+            return;
+          }
+          if (e.target.closest(".cb-note") || e.target.closest(".cb-note-delete")) return;
+          const rect = e.currentTarget.getBoundingClientRect();
+          const xPct = clamp(((e.clientX - rect.left) / rect.width) * 100, 2, 88);
+          const yPct = clamp(((e.clientY - rect.top) / rect.height) * 100, 2, 90);
+          addNoteAt(pageId, xPct, yPct);
+        },
+        [addNoteAt]
+      );
+
+      useEffect(() => {
+        if (!focusNoteId) return;
+        const node = noteNodeRefs.current.get(focusNoteId);
+        if (node) {
+          node.focus();
+          node.style.height = "auto";
+          node.style.height = node.scrollHeight + "px";
+        }
+        setFocusNoteId(null);
+      }, [pages, focusNoteId]);
+
+      const autosizeNote = useCallback((node) => {
+        if (!node) return;
+        node.style.height = "auto";
+        node.style.height = node.scrollHeight + "px";
+      }, []);
+
+      const applyCoverflow = useCallback(() => {
+        if (!scrollerRef.current || !pageWidth) return;
+        const raw = scrollerRef.current.scrollLeft / pageWidth;
+        const items = scrollerRef.current.querySelectorAll(".cb-page");
+        items.forEach((el, i) => {
+          const delta = i - raw;
+          if (Math.abs(delta) > 2) {
+            el.style.transform = "";
+            el.style.opacity = "";
+            el.style.zIndex = "";
+            return;
+          }
+          const rotY = Math.max(-25, Math.min(25, delta * -22));
+          const rotZ = Math.max(-10, Math.min(10, delta * -8));
+          const scale = 1 - Math.min(0.05, Math.abs(delta) * 0.04);
+          const op = 1 - Math.min(0.4, Math.abs(delta) * 0.3);
+
+          el.style.transformOrigin = "bottom right";
+          el.style.transform = `perspective(1400px) rotateY(${rotY}deg) rotateZ(${rotZ}deg) scale(${scale})`;
+          el.style.opacity = String(Math.max(0.35, op));
+          el.style.zIndex = String(10 - Math.round(Math.abs(delta) * 5));
+        });
+      }, [pageWidth]);
+
+      const handleScroll = useCallback(() => {
+        if (rafRef.current) return;
+        rafRef.current = requestAnimationFrame(() => {
+          rafRef.current = null;
+          if (!scrollerRef.current || !pageWidth) return;
+          const idx = Math.round(scrollerRef.current.scrollLeft / pageWidth);
+          if (!isProgrammaticScroll.current) {
+            setCurrentIndex((ci) => (ci !== idx ? idx : ci));
+          }
+          applyCoverflow();
+          if (showHint) {
+            setShowHint(false);
+          }
+        });
+      }, [pageWidth, applyCoverflow, showHint]);
+
+      useEffect(() => {
+        const el = scrollerRef.current;
+        if (!el) return;
+        el.addEventListener("scroll", handleScroll, { passive: true });
+        applyCoverflow();
+        return () => el.removeEventListener("scroll", handleScroll);
+      }, [handleScroll, applyCoverflow, pages]);
+
+      useEffect(() => {
+        const el = scrollerRef.current;
+        if (!el || !pages) return;
+        let isDown = false;
+        let startX = 0;
+        let startScroll = 0;
+        const down = (e) => {
+          if (e.target.closest(".cb-note") || e.target.closest(".cb-add-btn")) return;
+          isDown = true;
+          startX = e.clientX;
+          startScroll = el.scrollLeft;
+          dragDistanceRef.current = 0;
+          el.style.cursor = "grabbing";
+        };
+        const move = (e) => {
+          if (!isDown) return;
+          const delta = e.clientX - startX;
+          dragDistanceRef.current = Math.abs(delta);
+          el.scrollLeft = startScroll - delta;
+          applyCoverflow();
+        };
+        const up = () => {
+          if (!isDown) return;
+          isDown = false;
+          el.style.cursor = "grab";
+          if (dragDistanceRef.current > 6) {
+            const idx = Math.round(el.scrollLeft / pageWidth);
+            scrollToIndex(Math.max(0, Math.min(pages.length - 1, idx)));
+          }
+        };
+        el.addEventListener("mousedown", down);
+        window.addEventListener("mousemove", move);
+        window.addEventListener("mouseup", up);
+        return () => {
+          el.removeEventListener("mousedown", down);
+          window.removeEventListener("mousemove", move);
+          window.removeEventListener("mouseup", up);
+        };
+      }, [pageWidth, pages, scrollToIndex, applyCoverflow]);
+
+      useEffect(() => {
+        if (!isAuthenticated) return;
+        hintTimerRef.current = setTimeout(() => setShowHint(false), 3400);
+        return () => clearTimeout(hintTimerRef.current);
+      }, [isAuthenticated]);
+
+      const styles = `
+        @import url('https://fonts.googleapis.com/css2?family=PT+Sans:wght@400;700&family=Caveat:wght@400;600;700&display=swap');
+
+        .cb-app-outer {
+          --paper: #faf6ec;
+          --grid: #c3d6e9;
+          --margin: #c65959;
+          --ink: #29365a;
+          --cover: #3d2a1c;
+          --cover-dark: #2b1c12;
+          --tab-bg: #e6cda3;
+          --tab-bg-active: #8a3636;
+          --tab-text: #5b4324;
+          --tab-text-active: #fdf3e4;
+          --accent: #8a3636;
+          --font-hand: 'Caveat', 'Comic Sans MS', cursive;
+          --font-ui: 'PT Sans', 'Segoe UI', Arial, sans-serif;
+
+          min-height: 100vh;
+          min-height: 100dvh;
+          display: flex;
+          justify-content: center;
+          align-items: stretch;
+          background: #17110b;
+          font-family: var(--font-ui);
+        }
+        .cb-app {
+          position: relative;
+          width: 100%;
+          max-width: 480px;
+          height: 100vh;
+          height: 100dvh;
+          background: var(--cover);
+          display: flex;
+          flex-direction: column;
+          overflow: hidden;
+          box-shadow: 0 0 60px rgba(0,0,0,0.55);
+        }
+        .cb-loading {
+          width: 100%;
+          max-width: 480px;
+          height: 100vh;
+          height: 100dvh;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          background: var(--paper, #faf6ec);
+          color: #29365a;
+          font-family: 'Caveat', cursive;
+          font-size: 28px;
+          animation: cb-pulse 1.4s ease-in-out infinite;
+        }
+        @keyframes cb-pulse { 0%,100% { opacity: .55 } 50% { opacity: 1 } }
+
+        .cb-auth-screen {
+          width: 100%;
+          max-width: 480px;
+          height: 100vh;
+          height: 100dvh;
+          display: flex;
+          flex-direction: column;
+          align-items: center;
+          justify-content: center;
+          background: var(--cover);
+          color: #f3e6cf;
+          padding: 20px;
+          box-sizing: border-box;
+          box-shadow: 0 0 60px rgba(0,0,0,0.55);
+        }
+        .cb-auth-box {
+          background: var(--cover-dark);
+          padding: 30px 24px;
+          border-radius: 12px;
+          width: 100%;
+          max-width: 320px;
+          display: flex;
+          flex-direction: column;
+          align-items: center;
+          box-shadow: 0 10px 25px rgba(0,0,0,0.4);
+          border: 1px solid rgba(233,217,191,0.1);
+        }
+        .cb-auth-title {
+          font-size: 18px;
+          font-weight: 700;
+          margin-bottom: 6px;
+          letter-spacing: 1px;
+          text-transform: uppercase;
+        }
+        .cb-auth-subtitle {
+          font-size: 13px;
+          opacity: 0.7;
+          margin-bottom: 20px;
+          text-align: center;
+        }
+        .cb-auth-input {
+          width: 100%;
+          padding: 12px 14px;
+          background: #17110b;
+          border: 2px solid ${authError ? '#8a3636' : 'rgba(233,217,191,0.2)'};
+          border-radius: 8px;
+          color: #fff;
+          font-size: 18px;
+          text-align: center;
+          letter-spacing: 4px;
+          outline: none;
+          box-sizing: border-box;
+          transition: border-color .2s ease;
+          margin-bottom: 12px;
+        }
+        .cb-auth-input:focus {
+          border-color: var(--accent);
+        }
+        .cb-auth-btn {
+          width: 100%;
+          padding: 12px;
+          background: var(--accent);
+          color: #fff;
+          border: none;
+          border-radius: 8px;
+          font-weight: 700;
+          font-size: 14px;
+          cursor: pointer;
+          transition: filter .15s ease;
+        }
+        .cb-auth-btn:active { filter: brightness(0.9); }
+        .cb-auth-error {
+          color: #ff8585;
+          font-size: 12px;
+          margin-top: 10px;
+          text-align: center;
+        }
+
+        .cb-topbar {
+          flex: 0 0 auto;
+          display: flex;
+          align-items: center;
+          justify-content: space-between;
+          padding: 0 14px;
+          height: 38px;
+          background: var(--cover-dark);
+          color: #e9d9bf;
+        }
+        .cb-brand {
+          font-family: var(--font-ui);
+          font-weight: 700;
+          font-size: 12px;
+          letter-spacing: 1.5px;
+          text-transform: uppercase;
+          opacity: 0.85;
+        }
+        .cb-save {
+          font-size: 11px;
+          opacity: 0;
+          transition: opacity .3s ease;
+          color: #e9d9bf;
+        }
+        .cb-save-saving, .cb-save-saved { opacity: 0.85; }
+
+        .cb-body {
+          flex: 1 1 auto;
+          display: flex;
+          min-height: 0;
+          position: relative;
+          perspective: 1600px;
+        }
+
+        .cb-spine {
+          flex: 0 0 14px;
+          background: linear-gradient(90deg, var(--cover-dark), var(--cover));
+          display: flex;
+          flex-direction: column;
+          justify-content: space-evenly;
+          align-items: center;
+          z-index: 20;
+        }
+        .cb-spine span {
+          width: 6px;
+          height: 6px;
+          border-radius: 50%;
+          background: rgba(0,0,0,0.35);
+          box-shadow: inset 0 1px 1px rgba(0,0,0,0.4);
+        }
+
+        .cb-scroller {
+          flex: 1 1 auto;
+          display: flex;
+          overflow-x: auto;
+          overflow-y: hidden;
+          scroll-snap-type: x mandatory;
+          scroll-snap-stop: always;
+          -webkit-overflow-scrolling: touch;
+          scrollbar-width: none;
+          cursor: grab;
+          scroll-behavior: smooth;
+        }
+        .cb-scroller::-webkit-scrollbar { display: none; }
+
+        .cb-page {
+          flex: 0 0 100%;
+          scroll-snap-align: center;
+          position: relative;
+          height: 100%;
+          background-color: var(--paper);
+          background-image:
+            repeating-linear-gradient(to right, transparent 0, transparent 27px, var(--grid) 27px, var(--grid) 28px),
+            repeating-linear-gradient(to bottom, transparent 0, transparent 27px, var(--grid) 27px, var(--grid) 28px);
+          display: flex;
+          flex-direction: column;
+          will-change: transform, opacity;
+          transition: transform 0.5s cubic-bezier(0.25, 1, 0.5, 1), opacity 0.5s ease;
+        }
+
+        .cb-margin-line {
+          position: absolute;
+          top: 0;
+          bottom: 0;
+          left: 46px;
+          width: 2px;
+          background: var(--margin);
+          opacity: 0.7;
+          z-index: 1;
+        }
+
+        .cb-watermark {
+          position: absolute;
+          right: -10px;
+          bottom: -30px;
+          font-family: var(--font-ui);
+          font-weight: 700;
+          font-size: clamp(140px, 42vw, 240px);
+          line-height: 1;
+          color: var(--ink);
+          opacity: 0.055;
+          pointer-events: none;
+          user-select: none;
+          z-index: 0;
+        }
+
+        .cb-page-head {
+          position: relative;
+          z-index: 2;
+          display: flex;
+          align-items: center;
+          justify-content: space-between;
+          padding: 12px 14px 4px 14px;
+          flex: 0 0 auto;
+        }
+        .cb-page-letters {
+          display: flex;
+          align-items: baseline;
+          gap: 8px;
+          font-family: var(--font-hand);
+          font-weight: 700;
+          color: var(--ink);
+          font-size: 32px;
+        }
+        .cb-variant-chip {
+          font-family: var(--font-ui);
+          font-size: 11px;
+          font-weight: 700;
+          background: var(--accent);
+          color: #fff;
+          padding: 3px 9px;
+          border-radius: 10px;
+          white-space: nowrap;
+        }
+        .cb-add-btn {
+          width: 32px;
+          height: 32px;
+          border-radius: 50%;
+          border: none;
+          background: var(--accent);
+          color: #fff;
+          font-size: 19px;
+          line-height: 1;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          box-shadow: 0 2px 5px rgba(0,0,0,0.3);
+          cursor: pointer;
+          flex: 0 0 auto;
+          transition: transform .15s ease;
+        }
+        .cb-add-btn:active { transform: scale(0.9); }
+        .cb-add-btn:focus-visible { outline: 2px solid #fff; outline-offset: 2px; }
+
+        .cb-canvas {
+          position: relative;
+          z-index: 2;
+          flex: 1 1 auto;
+          width: 100%;
+          min-height: 0;
+          cursor: text;
+        }
+
+        .cb-note-wrap {
+          position: absolute;
+          z-index: 3;
+          max-width: min(230px, 74%);
+        }
+        .cb-note {
+          display: block;
+          width: min(230px, 60vw);
+          max-width: 100%;
+          border: none;
+          outline: none;
+          resize: none;
+          overflow: hidden;
+          background: transparent;
+          font-family: var(--font-hand);
+          font-size: 21px;
+          line-height: 26px;
+          color: var(--ink);
+          padding: 2px 4px;
+          border-radius: 4px;
+          transition: background .15s ease, box-shadow .15s ease;
+        }
+        .cb-note:hover { background: rgba(138,54,54,0.06); }
+        .cb-note:focus {
+          background: rgba(255,255,255,0.55);
+          box-shadow: 0 0 0 1px rgba(138,54,54,0.35);
+        }
+        .cb-note::placeholder { color: var(--ink); opacity: 0.3; }
+
+        .cb-note-delete {
+          position: absolute;
+          top: -9px;
+          right: -9px;
+          width: 18px;
+          height: 18px;
+          border-radius: 50%;
+          border: none;
+          background: var(--accent);
+          color: #fff;
+          font-size: 11px;
+          line-height: 1;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          cursor: pointer;
+          opacity: 0;
+          pointer-events: none;
+          transition: opacity .15s ease;
+          z-index: 4;
+        }
+        .cb-note-wrap:hover .cb-note-delete,
+        .cb-note-wrap:focus-within .cb-note-delete {
+          opacity: 1;
+          pointer-events: auto;
+        }
+
+        .cb-nav-btn {
+          position: absolute;
+          top: 50%;
+          transform: translateY(-50%);
+          z-index: 25;
+          width: 34px;
+          height: 34px;
+          border-radius: 50%;
+          border: none;
+          background: rgba(61,42,28,0.28);
+          color: #fff;
+          font-size: 16px;
+          cursor: pointer;
+          transition: opacity .2s ease, background .2s ease;
+        }
+        .cb-nav-btn:hover { background: rgba(61,42,28,0.55); }
+        .cb-nav-btn[disabled] { opacity: 0; pointer-events: none; }
+        .cb-nav-prev { left: 6px; }
+        .cb-nav-next { right: 6px; }
+
+        .cb-tabs {
+          flex: 0 0 34px;
+          display: flex;
+          flex-direction: column;
+          background: var(--cover-dark);
+          z-index: 20;
+        }
+        .cb-tab {
+          flex: 1 1 0;
+          min-height: 0;
+          border: none;
+          background: var(--tab-bg);
+          color: var(--tab-text);
+          font-family: var(--font-ui);
+          font-weight: 700;
+          font-size: 10px;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          position: relative;
+          cursor: pointer;
+          margin: 0.5px 0;
+          border-radius: 4px 0 0 4px;
+          transition: transform .18s ease, background .18s ease, color .18s ease;
+        }
+        .cb-tab:nth-child(odd) { filter: brightness(0.96); }
+        .cb-tab-active {
+          background: var(--tab-bg-active);
+          color: var(--tab-text-active);
+          transform: translateX(-6px);
+          z-index: 2;
+          box-shadow: -2px 2px 5px rgba(0,0,0,0.3);
+        }
+        .cb-tab-count {
+          position: absolute;
+          top: 1px;
+          right: 2px;
+          font-size: 7px;
+        }
+        .cb-tab:focus-visible { outline: 2px solid var(--accent); outline-offset: -2px; }
+
+        .cb-hint {
+          position: absolute;
+          left: 50%;
+          bottom: 16px;
+          transform: translateX(-50%);
+          z-index: 30;
+          background: rgba(61,42,28,0.85);
+          color: #f3e6cf;
+          font-family: var(--font-ui);
+          font-size: 12px;
+          padding: 8px 14px;
+          border-radius: 20px;
+          pointer-events: none;
+          transition: opacity .4s ease;
+          white-space: nowrap;
+          text-align: center;
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+          .cb-scroller { scroll-behavior: auto; }
+          .cb-tab, .cb-add-btn, .cb-hint, .cb-note-delete { transition: none; }
+        }
+      `;
+
+      if (!isAuthenticated) {
+        return (
+          <div className="cb-app-outer">
+            <style>{styles}</style>
+            <div className="cb-auth-screen">
+              <form className="cb-auth-box" onSubmit={handleLogin}>
+                <div className="cb-auth-title">Тетрадь · Алфавит</div>
+                <div className="cb-auth-subtitle">Введите пароль для доступа</div>
+                <input
+                  type="password"
+                  className="cb-auth-input"
+                  value={passwordInput}
+                  onChange={(e) => setPasswordInput(e.target.value)}
+                  placeholder="••••"
+                  autoFocus
+                  maxLength={10}
+                />
+                <button type="submit" className="cb-auth-btn">Войти</button>
+                {authError && <div className="cb-auth-error">Неверный пароль</div>}
+              </form>
+            </div>
+          </div>
+        );
+      }
+
+      if (!pages) {
+        return (
+          <div className="cb-app-outer">
+            <style>{styles}</style>
+            <div className="cb-loading">Открываем тетрадь…</div>
+          </div>
+        );
+      }
+
+      const firstIndexOfLetter = (letter) => pages.findIndex((p) => p.letter === letter);
+      const variantCountFor = (letter) => pages.filter((p) => p.letter === letter).length;
+      const current = pages[currentIndex] || pages[0];
+
+      return (
+        <div className="cb-app-outer">
+          <style>{styles}</style>
+          <div className="cb-app">
+            <div className="cb-topbar">
+              <span className="cb-brand">Тетрадь · Алфавит</span>
+              <span className={`cb-save cb-save-${saveState}`}>
+                {saveState === "saving" ? "Сохраняем…" : saveState === "saved" ? "Сохранено" : ""}
+              </span>
+            </div>
+
+            <div className="cb-body">
+              <div className="cb-spine" aria-hidden="true">
+                {Array.from({ length: 16 }).map((_, i) => (
+                  <span key={i} />
+                ))}
+              </div>
+
+              <div className="cb-scroller" ref={scrollerRef}>
+                {pages.map((page) => (
+                  <div className="cb-page" key={page.id}>
+                    <div className="cb-page-head">
+                      <div className="cb-page-letters">
+                        <span>{page.letter.toUpperCase() + page.letter}</span>
+                        {page.variant > 1 && (
+                          <span className="cb-variant-chip">лист {page.variant}</span>
+                        )}
+                      </div>
+                      <button
+                        className="cb-add-btn"
+                        onClick={() => handleAddVariant(page.id)}
+                        aria-label={`Добавить ещё один лист «${page.letter}»`}
+                        title="Добавить лист"
+                      >
+                        +
+                      </button>
+                    </div>
+
+                    <div
+                      className="cb-canvas"
+                      onClick={(e) => handleCanvasClick(e, page.id)}
+                    >
+                      <div className="cb-margin-line" />
+                      <div className="cb-watermark">{page.letter.toUpperCase()}</div>
+
+                      {page.notes.map((note) => (
+                        <div
+                          key={note.id}
+                          className="cb-note-wrap"
+                          style={{ left: `${note.x}%`, top: `${note.y}%` }}
+                          onMouseDown={(e) => e.stopPropagation()}
+                          onClick={(e) => e.stopPropagation()}
+                        >
+                          <textarea
+                            className="cb-note"
+                            rows={1}
+                            value={note.text}
+                            placeholder="пиши тут…"
+                            ref={(node) => {
+                              if (node) noteNodeRefs.current.set(note.id, node);
+                              else noteNodeRefs.current.delete(note.id);
+                            }}
+                            onInput={(e) => autosizeNote(e.target)}
+                            onChange={(e) => updateNoteText(page.id, note.id, e.target.value)}
+                            onBlur={(e) => handleNoteBlur(page.id, note.id, e.target.value)}
+                          />
+                          <button
+                            className="cb-note-delete"
+                            onMouseDown={(e) => e.preventDefault()}
+                            onClick={() => deleteNote(page.id, note.id)}
+                            aria-label="Удалить запись"
+                            title="Удалить"
+                          >
+                            ×
+                          </button>
+                        </div>
+                      ))}
+                    </div>
+                  </div>
+                ))}
+              </div>
+
+              <button
+                className="cb-nav-btn cb-nav-prev"
+                onClick={() => scrollToIndex(Math.max(0, currentIndex - 1))}
+                disabled={currentIndex === 0}
+                aria-label="Предыдущий лист"
+              >
+                ‹
+              </button>
+              <button
+                className="cb-nav-btn cb-nav-next"
+                onClick={() => scrollToIndex(Math.min(pages.length - 1, currentIndex + 1))}
+                disabled={currentIndex === pages.length - 1}
+                aria-label="Следующий лист"
+              >
+                ›
+              </button>
+
+              {showHint && (
+                <div className="cb-hint">
+                  Тапни в любом месте листа, чтобы написать · Свайпни, чтобы перелистнуть →
+                </div>
+              )}
+
+              <div className="cb-tabs" role="tablist" aria-label="Алфавит">
+                {ALPHABET.map((letter) => {
+                  const idx = firstIndexOfLetter(letter);
+                  const isActive = current.letter === letter;
+                  const count = variantCountFor(letter);
+                  return (
+                    <button
+                      key={letter}
+                      className={`cb-tab ${isActive ? "cb-tab-active" : ""}`}
+                      onClick={() => scrollToIndex(idx)}
+                      role="tab"
+                      aria-selected={isActive}
+                      aria-label={`Буква ${letter.toUpperCase()}${count > 1 ? `, ${count} листа` : ""}`}
+                    >
+                      {letter.toUpperCase()}
+                      {count > 1 && <sup className="cb-tab-count">{count}</sup>}
+                    </button>
+                  );
+                })}
+              </div>
+            </div>
+          </div>
+        </div>
+      );
+    }
+
+    ReactDOM.render(<AlphabetNotebook />, document.getElementById("root"));
+  </script>
+</body>
+</html>
